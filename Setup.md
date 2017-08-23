@@ -23,6 +23,8 @@ Compile:
 Generate .jar file with dependencies: 
 `./mvn assembly:assembly`
 
+## Install Codequick
+
 Install Codequick on target path:
 `./docs/install.bat`
 
@@ -32,7 +34,18 @@ Create the path:
 
 Put the driver into the path above
 
-Change the config.properties setting correctly the follow keys: db=[one of postgre, sqlserver, oracle - if other, needs to create lang_database.properties] driverPath=/Projects/codequick/drivers/[driver_file_name] driverName=[driver name] connectionUrl=[database url] userName=[database user] password=[database password] schemas=[schema]
+Change the *config.properties* setting correctly the follow keys:
+```
+db=[one of postgre, sqlserver, oracle - if other, needs to create lang_database.properties]<br />
+driverPath=/Projects/codequick/drivers/[driver_file_name]<br />
+driverName=[driver name]<br />
+connectionUrl=[database url]<br />
+userName=[database user]<br />
+password=[database password]<br />
+schemas=[schema]<br />
+```
+
+## Run Codequick
 
 Export metadata files:
 `/Projects/Codequick/export.bat`
