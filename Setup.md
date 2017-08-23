@@ -48,9 +48,9 @@ schemas=[schema]
 
 ## Run Codequick
 
-Export metadata files:
+Export metadata files:<br />
 `/Projects/Codequick/export.bat`
 
-Build target files:
+Build target files:<br />
 `/Projects/Codequick/build.bat`
 
