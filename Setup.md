@@ -4,32 +4,33 @@
 
 Run the scripts bellow to create database and model for testing the Codequick.
 
-Create role, database and schema: 
+Create role, database and schema:<br />
 `./doc/sample-db-create.sql`
 
-Create sample model:
+Create sample model:<br />
 `./doc/sample-model.sql`
 
 ## Build the Codequick
 
 Commands to create eclipse project, compile, assembly, install, export and build files.
 
-Create eclipse project: 
+Create eclipse project:<br />
 `./mvn eclipse:eclipse`
 
-Compile: 
+Compile:<br />
 `./mvn clean install`
 
-Generate .jar file with dependencies: 
+Generate .jar file with dependencies:<br />
 `./mvn assembly:assembly`
 
 ## Install Codequick
 
-Install Codequick on target path:
+Install Codequick on target path:<br />
 `./docs/install.bat`
 
-Database driver configuration:<br />
-Create the path: 
+## Database driver configuration
+
+Create the path:<br />
 `/Projects/Codequick/drivers`
 
 Put the driver into the path above
