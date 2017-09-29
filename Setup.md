@@ -12,6 +12,8 @@ Create sample model:<br />
 
 ## Build the Codequick
 
+Install maven if you not have done yet clicking the link [https://maven.apache.org/index.html](https://maven.apache.org/index.html).
+
 Commands to create eclipse project, compile, assembly, install, export and build files.
 
 Create eclipse project:<br />
