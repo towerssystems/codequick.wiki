@@ -8,22 +8,22 @@ Download the [maven](https://maven.apache.org/index.html) and install it if you 
 ### Configure proxy if you are behind one.
 Edit the file apache-maven-3.5.0\conf\settings.xml and setting the properties bellow:
 
-`  <proxies>`
-    `<!-- proxy`
-     `| Specification for one proxy, to be used in connecting to the network.`
-     `|`
-    `-->`
-    `<proxy>`
-      `<id>optional</id>`
-      `<active>true</active>`
-      `<protocol>http</protocol>`
-      `<username>proxyuser</username>`
-      `<password>proxypass</password>`
-      `<host>proxy.host.net</host>`
-      `<port>80</port>`
-      `<nonProxyHosts>local.net|some.host.com</nonProxyHosts>`
-    `</proxy>`
-  `</proxies>`
+`  <proxies>`<br />
+    `<!-- proxy`<br />
+     `| Specification for one proxy, to be used in connecting to the network.`<br />
+     `|`<br />
+    `-->`<br />
+    `<proxy>`<br />
+      `<id>optional</id>`<br />
+      `<active>true</active>`<br />
+      `<protocol>http</protocol>`<br />
+      `<username>proxyuser</username>`<br />
+      `<password>proxypass</password>`<br />
+      `<host>proxy.host.net</host>`<br />
+      `<port>80</port>`<br />
+      `<nonProxyHosts>local.net|some.host.com</nonProxyHosts>`<br />
+    `</proxy>`<br />
+  `</proxies>`<br />
 
 ## PostgreSQL Script
 
